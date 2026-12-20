@@ -9,13 +9,18 @@ Thank you to Cincinnati Children's and Cintrifuse for providing the opportunity 
 ## Important Information 
 
 ``` DEAP-Info ```
-contains information regarding category specifications, current demo, pictures of demo, and other important information for building and designing project.
+Contains information regarding category specifications, current demo, pictures of demo, and other important information for building and designing project.
 
 ``` Concept ```
-contains the .svg image of the conceptualized prototype of PoGo product
+Contains the .svg image of the conceptualized prototype of PoGo product.
 
+``` Presentation ```
+Contains the presentation in Video format, PowerPoint, possible future feature (theoretical) implementations, and other miscellaneous documents.
 
-Patient Survey Form
+``` Working Demo ```
+Contains the source code of the project. Used HTML, CSS, and JavaScript to develop a feature-rich, new working demo of the website. Leveraged Codex and Anthropic agents in VS Code Cline extension. Delegated tasks between a planning agent, and building agent. Demo includes section for customer-end clients and business-end clients. Images below.
+
+## Patient Survey Form
 <img width="1916" height="965" alt="image" src="https://github.com/user-attachments/assets/a0d3ae43-183a-4077-973f-fe6fb7deb222" />
 
 ## Caregiver Survey Form
